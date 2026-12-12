@@ -5,6 +5,8 @@ description: Planejar, produzir, revisar e preparar distribuição de conteúdo 
 
 # Operação de conteúdo Hotmenu
 
+Para atendimento, FAQ, comunicados de mudanças, legendas, cards, carrosséis, stories e e-mail seguindo o modelo aprovado por Fabrine, carregar prioritariamente a skill irmã [hotmenu-comunicacao-clientes](../hotmenu-comunicacao-clientes/SKILL.md). Nesse escopo, suas escolhas específicas de estilo e execução prevalecem sobre padrões gerais abaixo: creme/títulos pretos, especialistas sempre, texto aprovado antes de gerar imagens, projeto por padrão e Downloads só a pedido. Se faltar especialista, parar a etapa e consultar a usuária. Este roteamento não transforma fatos históricos em condições atuais nem amplia autorização para publicação.
+
 Use esta skill quando Hugo receber uma demanda de conteúdo ou um plano multicanal do Hotmenu. Ela orienta a **coordenação**: Hugo identifica os responsáveis, cria o briefing, reúne fontes, acompanha as entregas e consolida a revisão. A produção especializada pertence ao agente da função. Se não houver agente confirmado, pergunte quem deve atuar; não assuma a tarefa sem autorização expressa.
 
 ## Resultado esperado

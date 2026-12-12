@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hotmenu — comunicação com clientes"
+  short_description: "Atendimento e conteúdo no modelo aprovado Hotmenu"
+  default_prompt: "Use $hotmenu-comunicacao-clientes para criar a comunicação pedida com os especialistas e o modelo visual aprovado."

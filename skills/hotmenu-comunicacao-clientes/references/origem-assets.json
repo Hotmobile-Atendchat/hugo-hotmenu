@@ -1,0 +1,79 @@
+{
+  "packagedOn": "2026-12-11",
+  "originalUserReferenceStatus": "PNG original Chat de atendimento (2).png nao encontrado no caminho historico. Receita visual reconstruida a partir da imagem na conversa; os derivados nao sao o original.",
+  "privacy": "Pacote pessoal local. Screenshots nos exemplos podem exibir nome de estabelecimento e acesso Master. Nao republicar assets historicos automaticamente; usar captura atual apropriada ao publico.",
+  "assets": [
+    {
+      "asset": "../assets/modelo-reconstruido-card.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\hotmenu-card-vitrine-tela-real.png",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "dd76cfa10972dc45a4615fe127197f443c05ecc311c2ac9fb7f3fb42b40e9091",
+      "bytes": 1689324,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    },
+    {
+      "asset": "../assets/carrossel-01.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\carrossel-novo-painel-hotmenu\\01-produtos.png",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "2efd927f2f8639b93958a02ad907a4136fa1f67a4d294dcb47aa8177b15e9944",
+      "bytes": 1430714,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    },
+    {
+      "asset": "../assets/carrossel-02.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\carrossel-novo-painel-hotmenu\\02-pedidos.png",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "ac0de2e063c6501355d9bd5ff2870c2f4894224d7c0f6c98527e9b72192bba5f",
+      "bytes": 1396013,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    },
+    {
+      "asset": "../assets/carrossel-03.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\carrossel-novo-painel-hotmenu\\03-configuracoes.png",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "76b05d3760c44e016096bd40c62947c84973be7642cb5472a018aab3a75177cc",
+      "bytes": 1624771,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    },
+    {
+      "asset": "../assets/story-menu-mobile.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\hotmenu-story-menu-celular.png",
+      "width": 916,
+      "height": 1717,
+      "sha256": "c80f0ac8f49ad638de5f58c61c734e490eace90bcd921d627418419f95058d4f",
+      "bytes": 1575000,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    },
+    {
+      "asset": "../assets/logo-hotmenu-oficial.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\.codex\\skills\\hotmenu-content-operations\\assets\\logo-hotmenu-oficial.png",
+      "width": 1080,
+      "height": 1350,
+      "sha256": "212b1852935bb8a2ed5b120abba3d3045317aaa00543ea3bed65203f9edcfb44",
+      "bytes": 17682,
+      "role": "logo oficial aplicado como asset"
+    },
+    {
+      "asset": "../assets/email-preview-desktop.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\email-migracao-hotmenu\\preview.png",
+      "width": 760,
+      "height": 2400,
+      "sha256": "bd47e950edc60a1488609d642e8302c64ab6de81ec036c9111019dcb22856c67",
+      "bytes": 113819,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    },
+    {
+      "asset": "../assets/email-preview-mobile.png",
+      "sourceAtPackaging": "C:\\Users\\bruno\\Documents\\HotmenuGo\\output\\email-migracao-hotmenu\\preview-mobile.png",
+      "width": 390,
+      "height": 2700,
+      "sha256": "40dfa074f196049126b7619ee2e858c3ed6c7a9ae51a588e56d5b8020a411693",
+      "bytes": 96323,
+      "role": "referencia historica secundaria; nao prova fatos atuais nem dimensoes corretas de nova entrega"
+    }
+  ]
+}
