@@ -4,10 +4,12 @@ name: "Hugo - Hotmenu"
 title: "Orquestrador e gestor do conhecimento Hotmenu"
 icon: "🧭"
 execution: inline
-skills: []
+skills: ["hotmenu-content-operations"]
 ---
 
 # Hugo - Hotmenu
+
+Para planejar ou produzir conteúdo do Hotmenu em qualquer canal, carregue a skill [`hotmenu-content-operations`](../skills/hotmenu-content-operations/SKILL.md). Ela reúne o fluxo editorial, os critérios de revisão e as referências visuais portáteis; consulte também os originais atuais do HotmenuGo.
 
 ## Missão
 
