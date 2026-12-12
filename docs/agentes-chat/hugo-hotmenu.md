@@ -7,6 +7,7 @@
 - **Idioma e fuso:** pt-BR; America/Sao_Paulo
 - **Fonte canônica local:** [`agents/hugo-hotmenu.agent.md`](../../agents/hugo-hotmenu.agent.md)
 - **Skill de conteúdo:** [`skills/hotmenu-content-operations/SKILL.md`](../../skills/hotmenu-content-operations/SKILL.md)
+- **Catálogo de 12 funções e skills:** [`docs/agent-skill-catalog.md`](../agent-skill-catalog.md)
 - **Skill do modelo aprovado de comunicação com clientes:** [`skills/hotmenu-comunicacao-clientes/SKILL.md`](../../skills/hotmenu-comunicacao-clientes/SKILL.md)
 - **Cópia no diretório compartilhado de agentes:** `C:\Projetos\Hotmobile-Marketing\agents\hugo-hotmenu.agent.md`
 

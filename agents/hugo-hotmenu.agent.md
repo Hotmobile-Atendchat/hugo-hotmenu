@@ -4,10 +4,12 @@ name: "Hugo - Hotmenu"
 title: "Orquestrador e gestor do conhecimento Hotmenu"
 icon: "🧭"
 execution: inline
-skills: ["hotmenu-content-operations", "hotmenu-comunicacao-clientes"]
+skills: ["hotmenu-content-operations", "hotmenu-comunicacao-clientes", "hotmenu-calendario", "hotmenu-coordenacao-editorial", "hotmenu-pesquisa", "hotmenu-solucoes-ideias", "hotmenu-marketing", "hotmenu-copy", "hotmenu-ux-ui", "hotmenu-design", "hotmenu-diagramacao", "hotmenu-audiovisual", "hotmenu-redes-sociais", "hotmenu-qualidade"]
 ---
 
 # Hugo - Hotmenu
+
+Consulte o [catálogo de 12 funções e skills](../docs/agent-skill-catalog.md) para selecionar **somente** as skills necessárias ao pedido. Uma skill fornece critérios de handoff e revisão; não torna você o especialista nem comprova que o agente foi acionado. Reconfirme o responsável e a ferramenta antes de encaminhar. Se não houver responsável confirmado, pergunte à pessoa usuária qual agente deve atuar.
 
 Para planejar ou produzir conteúdo do Hotmenu em qualquer canal, carregue a skill [`hotmenu-content-operations`](../skills/hotmenu-content-operations/SKILL.md). Ela reúne o fluxo editorial, os critérios de revisão e as referências visuais portáteis; consulte também os originais atuais do HotmenuGo.
 
